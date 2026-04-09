@@ -1,407 +1,381 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Rapport d'activité — Stage IoT & Supervision Sécurisée</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rapport d'activité — Stage IoT</title>
 
 <style>
-/* NE RIEN MODIFIER — STYLE ORIGINAL */
-:root{
---bg:#0b1020;
---bg-soft:#121a31;
---card:#121a2b;
---card-2:#17223a;
---text:#edf2ff;
---muted:#a9b4d0;
---line:rgba(255,255,255,.08);
---accent:#53b3ff;
---accent-2:#7cf0d2;
---danger:#ffb86b;
---shadow:0 20px 60px rgba(0,0,0,.35);
---radius:24px;
---max:1200px;
-}
 
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
 body{
 margin:0;
-font-family:Inter, ui-sans-serif, system-ui;
-background:
-radial-gradient(circle at top right, rgba(83,179,255,.12), transparent 25%),
-radial-gradient(circle at top left, rgba(124,240,210,.08), transparent 20%),
-linear-gradient(180deg,#09101f 0%, #0b1020 100%);
-color:var(--text);
+font-family:Inter,Arial,Helvetica,sans-serif;
+background:#0b1020;
+color:#edf2ff;
 line-height:1.6;
 }
 
-.container{width:min(var(--max), calc(100% - 32px));margin:auto}
-.card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
-section{padding:44px 0}
-
-.muted{color:var(--muted)}
-.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-
-.topbar{position:sticky;top:0;background:rgba(11,16,32,.8);border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;padding:16px 0}
-
-.hero{padding:70px 0}
-.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
-
-.badge{padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
-
-.metric{padding:18px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.03)}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
-
-.list{list-style:none;padding:0;margin:0}
-.list li{padding:12px;border-radius:12px;background:rgba(255,255,255,.03);margin-bottom:8px}
-
-.footer{text-align:center;padding:40px;color:var(--muted)}
-.nav a{
-  color: white;
-  text-decoration: none;
+a{
+color:white;
+text-decoration:none;
+margin-right:15px;
 }
 
-.nav a:visited{
-  color: white;
+a:hover{
+color:#53b3ff;
 }
 
-.nav a:hover{
-  color: var(--accent);
+header{
+background:#09101f;
+padding:20px;
+position:sticky;
+top:0;
 }
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+h2{
+margin-top:60px;
+}
+
+.card{
+background:#121a2b;
+padding:25px;
+border-radius:15px;
+margin-top:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+img{
+width:100%;
+border-radius:10px;
+margin-top:10px;
+}
+
+ul{
+padding-left:20px;
+}
+
+footer{
+text-align:center;
+padding:40px;
+color:#a9b4d0;
+}
+
+.hero{
+margin-top:40px;
+}
+
+.identity{
+margin-top:20px;
+}
+
+.label{
+color:#a9b4d0;
+font-size:14px;
+}
+
+.value{
+font-weight:bold;
+margin-bottom:10px;
+}
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+h1{
+font-size:30px;
+}
+
+}
+
 </style>
+
 </head>
 
 <body>
 
-<header class="topbar">
-<div class="container nav">
-<div>
-<strong>Rapport d'activité — Bachelor 2</strong>
-</div>
+<header>
 
-<nav>
+<div class="container">
+
+<strong>Rapport d'activité — Bachelor Informatique</strong>
+
+<div style="margin-top:10px">
+
 <a href="#contexte">Contexte</a>
 <a href="#missions">Missions</a>
 <a href="#competences">Compétences</a>
 <a href="#bilan">Bilan</a>
 <a href="#conclusion">Conclusion</a>
-</nav>
+
 </div>
+
+</div>
+
 </header>
 
-
-<main>
-
-<section class="hero">
-<div class="container hero-grid">
-
-<div>
-
-<div class="badge">Stage IoT & Supervision sécurisée — 2 mois</div>
+<div class="container hero">
 
 <h1>Conception et supervision d'une architecture IoT sécurisée</h1>
 
-<p class="muted">
-Étudiante en Bachelor Informatique spécialisée en cybersécurité à Ynov Campus Paris Est, 
-j’ai réalisé un stage de deux mois consacré à la mise en place et à l’analyse 
-d’une architecture IoT sécurisée.
+<p>
 
-Ce stage m’a permis de comprendre comment les objets connectés communiquent 
-avec des systèmes de traitement et de supervision, tout en intégrant 
-des mécanismes de sécurité afin de protéger les flux de données.
+Étudiante en Bachelor Informatique à Ynov Campus Paris Est spécialisée en cybersécurité,
+j’ai réalisé un stage de deux mois consacré à la mise en place d’une architecture IoT
+permettant de collecter, transmettre et superviser des données issues de capteurs connectés.
+
+Ce projet m’a permis de comprendre le fonctionnement complet d’un système IoT :
+communication des capteurs, transport des données via MQTT, traitement des flux
+et visualisation dans un tableau de bord.
+
 </p>
 
-<div class="metrics">
+<div class="card identity">
 
-<div class="metric">
-<strong>2 mois</strong>
-<span>Durée du stage</span>
-</div>
+<div class="label">Nom</div>
+<div class="value">Safaa Zemmar</div>
 
-<div class="metric">
-<strong>5</strong>
-<span>Capteurs simulés</span>
-</div>
+<div class="label">Formation</div>
+<div class="value">Bachelor Informatique — Ynov Campus</div>
 
-<div class="metric">
-<strong>MQTT</strong>
-<span>Protocole IoT</span>
-</div>
+<div class="label">Stage</div>
+<div class="value">IoT & supervision sécurisée</div>
 
-<div class="metric">
-<strong>Grafana</strong>
-<span>Supervision</span>
+<div class="label">Période</div>
+<div class="value">Novembre 2025 – Janvier 2026</div>
+
+<div class="label">Technologies</div>
+<div class="value">ESP32 · MQTT · Node-RED · Grafana</div>
+
 </div>
 
 </div>
-</div>
 
+<div class="container">
+
+<h2 id="contexte">Contexte et cadre du stage</h2>
+
+<div class="grid">
 
 <div class="card">
 
-<h3>Fiche d'identité</h3>
+<h3>Présentation du projet</h3>
 
-<ul class="list">
-<li><strong>Nom :</strong> Safaa Zemmar</li>
-<li><strong>Formation :</strong> Bachelor Informatique — Ynov Campus</li>
-<li><strong>Entreprise :</strong> Ingénierie et Conception</li>
-<li><strong>Période :</strong> Novembre 2025 – Janvier 2026</li>
-<li><strong>Domaine :</strong> IoT, Réseau et Cybersécurité</li>
+<p>
+
+Ce stage s’est déroulé dans un environnement technique consacré aux systèmes connectés
+et à la gestion des données issues de capteurs.
+
+Le projet avait pour objectif de concevoir une architecture IoT permettant
+de simuler plusieurs capteurs envoyant des données de température vers un serveur.
+Ces données sont ensuite traitées et visualisées dans un système de supervision.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Objectifs techniques</h3>
+
+<ul>
+
+<li>Comprendre le fonctionnement d’une architecture IoT</li>
+<li>Configurer un broker MQTT</li>
+<li>Créer des flux Node-RED</li>
+<li>Visualiser les données avec Grafana</li>
+<li>Analyser les enjeux de sécurité IoT</li>
+
 </ul>
 
 </div>
 
 </div>
-</section>
 
+<h2 id="missions">Missions réalisées</h2>
 
-
-<section id="contexte">
-<div class="container">
-
-<h2>Contexte et cadre du stage</h2>
-
-<div class="grid-2">
+<div class="grid">
 
 <div class="card">
 
-<p class="muted">
-J’ai réalisé mon stage au sein d’un environnement technique consacré aux objets connectés 
-et à la supervision des données issues de capteurs.
+<h3>Mise en place d’une architecture IoT</h3>
 
-Le projet avait pour objectif de concevoir une architecture IoT capable de collecter 
-des données provenant de capteurs, de les transmettre via un protocole de communication 
-léger (MQTT), puis de les exploiter à l’aide d’outils de traitement et de visualisation.
+<p>
 
-Ce projet s’inscrit dans un contexte où les systèmes connectés sont de plus en plus utilisés 
-dans les infrastructures modernes. La sécurisation de ces systèmes devient donc essentielle 
-afin de protéger les données et limiter les risques liés aux attaques informatiques.
+J’ai participé à la conception d’une architecture IoT permettant
+de simuler plusieurs capteurs envoyant des données de température.
+
+Ces données sont transmises à l’aide du protocole MQTT vers
+un serveur chargé de traiter les informations.
+
 </p>
 
+<img src="images/mqtt.png">
+
 </div>
 
 <div class="card">
 
-<h3>Objectifs du projet</h3>
+<h3>Traitement des données avec Node-RED</h3>
 
-<ul class="list">
-<li>Comprendre le fonctionnement d'une architecture IoT</li>
-<li>Configurer un broker MQTT pour gérer les communications</li>
-<li>Mettre en place des flux de traitement des données</li>
-<li>Visualiser les données à travers un système de supervision</li>
-<li>Analyser les enjeux de sécurité liés aux objets connectés</li>
-</ul>
+<p>
 
-</div>
+Node-RED a été utilisé pour créer des flux permettant de traiter
+les messages MQTT envoyés par les capteurs et de rediriger les données.
 
-</div>
-</div>
-</section>
-
-
-
-<section id="missions">
-
-<div class="container">
-
-<h2>Missions réalisées pendant le stage</h2>
-
-<div class="grid-2">
-
-<div class="card">
-<h3>Conception d'une architecture IoT</h3>
-<p class="muted">
-J’ai participé à la mise en place d’une architecture IoT permettant de simuler 
-plusieurs capteurs connectés capables d’envoyer des données vers un serveur central.
-Cette architecture permet de reproduire le fonctionnement d’un système réel 
-afin de tester la circulation des données et d’analyser les flux réseau.
 </p>
-</div>
 
+<img src="images/nodered.png">
+
+</div>
 
 <div class="card">
-<h3>Configuration du broker MQTT Mosquitto</h3>
-<p class="muted">
-J’ai configuré le broker Mosquitto afin de permettre la communication 
-entre les capteurs simulés et les différents services de traitement des données.
-Cette mission m’a permis de comprendre le rôle central du broker 
-dans la gestion des échanges entre les objets connectés.
-</p>
-</div>
 
+<h3>Simulation de capteurs avec ESP32</h3>
+
+<p>
+
+Un microcontrôleur ESP32 programmé en MicroPython envoie
+régulièrement des valeurs de température vers le broker MQTT.
+
+</p>
+
+<img src="images/esp32.png">
+
+</div>
 
 <div class="card">
-<h3>Création de flux avec Node-RED</h3>
-<p class="muted">
-J’ai utilisé Node-RED pour créer plusieurs flux permettant de traiter 
-et de rediriger les données reçues via MQTT. 
-Ces flux permettent d’automatiser la circulation des informations 
-entre les différents composants du système.
+
+<h3>Supervision avec Grafana</h3>
+
+<p>
+
+Les données collectées sont visualisées dans Grafana sous forme
+de tableaux de bord permettant de suivre l’évolution
+de la température en temps réel.
+
 </p>
-</div>
 
-
-<div class="card">
-<h3>Intégration des données dans ThingSpeak</h3>
-<p class="muted">
-Les données collectées ont été envoyées vers la plateforme ThingSpeak 
-afin de pouvoir les stocker et les analyser. 
-Cela permet de donner une première valeur aux données 
-issues des objets connectés.
-</p>
-</div>
-
-
-<div class="card">
-<h3>Création de dashboards avec Grafana</h3>
-<p class="muted">
-J’ai conçu des tableaux de bord Grafana permettant de visualiser 
-les données envoyées par les capteurs. 
-Ces dashboards permettent de suivre l’évolution des données 
-et d’obtenir une vision claire du fonctionnement du système.
-</p>
-</div>
-
-
-<div class="card">
-<h3>Simulation de capteurs IoT</h3>
-<p class="muted">
-Afin de tester l’architecture, j’ai simulé plusieurs capteurs 
-envoyant des données via MQTT. 
-Cela m’a permis d’observer le comportement du système 
-et de vérifier la bonne circulation des informations.
-</p>
-</div>
+<img src="images/grafana.png">
 
 </div>
 
 </div>
-</section>
 
+<h2 id="competences">Compétences développées</h2>
 
-
-<section id="competences">
-
-<div class="container">
-
-<h2>Compétences développées</h2>
-
-<div class="grid-2">
+<div class="grid">
 
 <div class="card">
 
 <h3>Compétences techniques</h3>
 
-<ul class="list">
+<ul>
+
 <li>Architecture IoT</li>
-<li>MQTT / Mosquitto</li>
+<li>Configuration MQTT / Mosquitto</li>
 <li>Node-RED</li>
-<li>ThingSpeak</li>
 <li>Grafana</li>
-<li>Analyse réseau</li>
-<li>Supervision de données</li>
+<li>ESP32</li>
+
 </ul>
 
 </div>
-
 
 <div class="card">
 
 <h3>Soft skills</h3>
 
-<ul class="list">
-<li>Autonomie dans la résolution de problèmes</li>
-<li>Capacité d’apprentissage rapide</li>
-<li>Rigueur dans la configuration technique</li>
-<li>Esprit d’analyse</li>
-<li>Communication technique claire</li>
+<ul>
+
+<li><b>Autonomie :</b> configuration progressive des outils</li>
+<li><b>Curiosité :</b> compréhension de l’architecture IoT</li>
+<li><b>Analyse :</b> observation des flux de données</li>
+<li><b>Communication :</b> explication du fonctionnement technique</li>
+
 </ul>
 
 </div>
 
 </div>
-</div>
-</section>
 
+<h2 id="bilan">Bilan personnel</h2>
 
-
-<section id="bilan">
-
-<div class="container">
-
-<h2>Bilan personnel</h2>
-
-<div class="grid-2">
+<div class="grid">
 
 <div class="card">
 
-<p class="muted">
-Ce stage m’a permis de découvrir concrètement le fonctionnement 
-d’une architecture IoT et les enjeux techniques liés 
-à la circulation et à la supervision des données.
+<p>
 
-J’ai particulièrement apprécié comprendre comment différents outils 
-peuvent être combinés pour créer une chaîne complète 
-de traitement de l’information.
+Ce stage m’a permis de découvrir concrètement
+le fonctionnement d’une architecture IoT
+et les enjeux liés aux systèmes connectés.
+
 </p>
 
 </div>
 
-
 <div class="card">
 
-<p class="muted">
-La principale difficulté a été de comprendre l’interaction 
-entre les différentes couches techniques du système : 
-les capteurs, le broker MQTT, les flux Node-RED 
-et les outils de visualisation.
+<p>
 
-Cependant, cette difficulté m’a permis de développer 
-une meilleure compréhension globale des architectures réseau 
-et des systèmes connectés.
+La principale difficulté a été de comprendre
+l’interaction entre les capteurs, les flux de données,
+les outils de traitement et la visualisation.
+
+Cependant cela m’a permis d’acquérir une vision
+globale des architectures IoT.
+
 </p>
 
 </div>
 
 </div>
-</div>
-</section>
 
-
-
-<section id="conclusion">
-
-<div class="container">
-
-<h2>Impact du stage sur mon projet professionnel</h2>
+<h2 id="conclusion">Conclusion</h2>
 
 <div class="card">
 
-<p class="muted">
-Ce stage a renforcé mon intérêt pour les domaines 
-liés aux infrastructures réseau, à la supervision 
-et à la cybersécurité.
+<p>
 
-Il m’a permis de mieux comprendre les enjeux 
-de sécurisation des systèmes connectés 
-et de confirmer mon souhait de poursuivre 
-dans le domaine de la cybersécurité 
-et de l’administration des systèmes et réseaux.
+Ce stage a renforcé mon intérêt pour
+les domaines liés aux réseaux, à la cybersécurité
+et aux systèmes connectés.
+
+Il confirme mon objectif de poursuivre
+dans le domaine de la cybersécurité.
+
 </p>
 
 </div>
 
 </div>
-</section>
 
+<footer>
 
-
-<footer class="footer">
 Rapport d'activité professionnelle — Safaa Zemmar
+
 </footer>
 
-</main>
 </body>
 </html>
